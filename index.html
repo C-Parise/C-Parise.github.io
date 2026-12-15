@@ -31,16 +31,8 @@
         body {
             font-family: Arial, Helvetica, sans-serif;
             background:
-                radial-gradient(
-                    circle at 20% 20%,
-                    rgba(108, 99, 255, 0.18),
-                    transparent 30%
-                ),
-                radial-gradient(
-                    circle at 80% 10%,
-                    rgba(0, 212, 255, 0.12),
-                    transparent 25%
-                ),
+                radial-gradient(circle at 20% 20%, rgba(108, 99, 255, 0.18), transparent 30%),
+                radial-gradient(circle at 80% 10%, rgba(0, 212, 255, 0.12), transparent 25%),
                 var(--bg);
             color: var(--text);
             line-height: 1.6;
@@ -126,11 +118,7 @@
         }
 
         h1 span {
-            background: linear-gradient(
-                90deg,
-                var(--primary),
-                var(--secondary)
-            );
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
             -webkit-background-clip: text;
             color: transparent;
         }
@@ -158,11 +146,7 @@
         }
 
         .btn-primary {
-            background: linear-gradient(
-                90deg,
-                var(--primary),
-                var(--secondary)
-            );
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
             color: white;
             border: none;
         }
@@ -284,6 +268,22 @@
             margin-top: 25px;
         }
 
+        .project-link {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 22px;
+            border-radius: 10px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .project-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.2);
+        }
+
         /* CONTACT */
 
         .contact {
@@ -361,7 +361,6 @@
     <!-- NAVBAR -->
 
     <header>
-
         <nav>
 
             <a href="#inicio" class="logo">
@@ -376,7 +375,6 @@
             </ul>
 
         </nav>
-
     </header>
 
 
@@ -523,22 +521,22 @@
             <div class="projects">
 
 
-                <!-- ROPICKS -->
+                <!-- ROCKPICKS -->
 
                 <div class="card project">
 
                     <img
                         src="ropicks.png"
-                        alt="Ropicks - Unreal Engine 5 game"
+                        alt="Rockpicks - Unreal Engine 5 game"
                         class="project-image"
                     >
 
                     <h3>
-                        Ropicks
+                        Rockpicks
                     </h3>
 
                     <p>
-                        Ropicks is a mining game developed in
+                        Rockpicks is an incremental mining game developed in
                         <strong>Unreal Engine 5</strong> using
                         <strong>Blueprints</strong>.
                     </p>
@@ -580,6 +578,15 @@
                         ✓ Completed
                     </div>
 
+                    <a
+                        href="https://github.com/C-Parise/Rockpicks"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        View on GitHub ↗
+                    </a>
+
                 </div>
 
 
@@ -594,11 +601,12 @@
                     >
 
                     <h3>
-                        Brenish
+                        Brenish: The Demon Hunter
                     </h3>
 
                     <p>
-                        Brenish is a <strong>2.5D boss fight</strong>
+                        Brenish: The Demon Hunter is a
+                        <strong>2.5D boss fight</strong>
                         developed in <strong>Unreal Engine 5</strong>.
                     </p>
 
@@ -615,16 +623,18 @@
                     </p>
 
                     <p>
-                        In the game, the player must survive the fight
-                        while battling a powerful boss. The main challenge
-                        is to avoid the boss's attacks, manage the fight,
-                        and deal enough damage to defeat it.
+                        The player wields a katana that charges faster
+                        while they are in danger. Once fully charged,
+                        the katana becomes powerful enough to defeat
+                        any demon with a single hit.
                     </p>
 
                     <p>
-                        The project focuses on experimenting with AI behavior,
-                        combat mechanics, and boss fight design in a 2.5D
-                        environment.
+                        The player must take calculated risks to charge
+                        their weapon while learning the boss's attack
+                        patterns. Double jump and dash abilities provide
+                        additional movement options to dodge attacks
+                        and survive the encounter.
                     </p>
 
                     <div class="project-tags">
@@ -633,6 +643,7 @@
                         <span>Artificial Intelligence</span>
                         <span>2.5D</span>
                         <span>Boss Fight</span>
+                        <span>Combat Mechanics</span>
                         <span>Game Development</span>
 
                     </div>
@@ -640,6 +651,15 @@
                     <div class="project-status">
                         ✓ Completed
                     </div>
+
+                    <a
+                        href="https://github.com/C-Parise/BrenishTDH"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        View on GitHub ↗
+                    </a>
 
                 </div>
 
@@ -659,33 +679,27 @@
                     </h3>
 
                     <p>
-                        Hunt or Be Hunted is a first-person PvP game developed
-                        in <strong>Unreal Engine 5</strong>.
+                        Hunt or Be Hunted is a competitive
+                        <strong>local multiplayer hunting game</strong>
+                        developed in <strong>Unreal Engine 5</strong>.
                     </p>
 
                     <p>
-                        I developed the entire game on my own, handling
-                        the gameplay programming, AI systems, and multiplayer
-                        networking. I used assets from Fab for 3D meshes
-                        and animations.
+                        The game runs on a Listen Server architecture,
+                        allowing players to compete against each other
+                        in a multiplayer experience.
                     </p>
 
                     <p>
-                        The project was originally created to showcase my knowledge
-                        of <strong>Artificial Intelligence</strong> and
-                        <strong>multiplayer networking</strong>.
+                        Players earn points by hunting randomly spawned
+                        animals or tracking down and eliminating their
+                        opponent. The first player to reach 3 points wins.
                     </p>
 
                     <p>
-                        Set in a snowy forest, the objective is to hunt down the
-                        target animal before your opponent does, or hunt down
-                        your opponent before they get to you.
-                    </p>
-
-                    <p>
-                        Several different animals can appear throughout the match,
-                        each featuring AI-driven behaviors and unique, complex
-                        reactions to the environment and players.
+                        The project explores multiplayer networking,
+                        AI-driven animal behavior, and competitive
+                        gameplay mechanics.
                     </p>
 
                     <div class="project-tags">
@@ -693,6 +707,7 @@
                         <span>Unreal Engine 5</span>
                         <span>Blueprints</span>
                         <span>Multiplayer</span>
+                        <span>Listen Server</span>
                         <span>Artificial Intelligence</span>
                         <span>Game Development</span>
                         <span>3D</span>
@@ -700,10 +715,97 @@
                     </div>
 
                     <div class="project-status">
-                        ✓ In Development
+                        ✓ Completed
                     </div>
 
+                    <a
+                        href="https://github.com/C-Parise/HuntorBeHunted"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        View on GitHub ↗
+                    </a>
+
                 </div>
+
+
+                <!-- PERFECT LAYOUT -->
+
+                <div class="card project">
+
+                    <img
+                        src="perfectlayout.png"
+                        alt="Perfect Layout - Feng Shui inspired puzzle game"
+                        class="project-image"
+                    >
+
+                    <h3>
+                        Perfect Layout
+                    </h3>
+
+                    <p>
+                        Perfect Layout is a Feng Shui-inspired
+                        <strong>puzzle game</strong> developed entirely
+                        in <strong>C++</strong>.
+                    </p>
+
+                    <p>
+                        The objective is to arrange furniture inside
+                        a house using the correct combinations and
+                        positions to maximize the player's score.
+                        Each furniture placement requires careful
+                        planning to achieve the best possible layout.
+                    </p>
+
+                    <p>
+                        This project was developed as a team of
+                        <strong>4 people</strong>. My main responsibilities
+                        involved creating and organizing all the game
+                        maps using <strong>Tiled</strong> and implementing
+                        their loading and integration into the C++ code.
+                    </p>
+
+                    <p>
+                        I also worked on the furniture positioning
+                        and orientation systems, allowing furniture
+                        pieces to be placed and rotated correctly
+                        within the game's grid.
+                    </p>
+
+                    <p>
+                        The project gave me practical experience
+                        working with a team, integrating external
+                        map data into a game engine, and developing
+                        gameplay systems in C++.
+                    </p>
+
+                    <div class="project-tags">
+
+                        <span>C++</span>
+                        <span>raylib</span>
+                        <span>Tiled</span>
+                        <span>Game Development</span>
+                        <span>Puzzle</span>
+                        <span>Team Project</span>
+
+                    </div>
+
+                    <div class="project-status">
+                        ✓ Completed
+                    </div>
+
+                    <a
+                        href="https://github.com/C-Parise/PerfectLayout/tree/main"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
+                        View on GitHub ↗
+                    </a>
+
+                </div>
+
 
             </div>
 
